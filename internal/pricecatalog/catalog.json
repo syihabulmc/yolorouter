@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "currency": "CNY",
   "unit": "per_million_tokens",
   "prices": {
@@ -370,6 +370,12 @@
       }
     },
     "api.baichuan-ai.com": {
+      "baichuan-tongue": {
+        "input": 6,
+        "output": 17,
+        "cacheWrite": null,
+        "cacheRead": null
+      },
       "baichuan-m3-plus": {
         "input": 5,
         "output": 9,
